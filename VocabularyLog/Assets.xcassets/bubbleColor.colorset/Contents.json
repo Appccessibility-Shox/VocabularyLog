@@ -2,12 +2,12 @@
   "colors" : [
     {
       "color" : {
-        "color-space" : "srgb",
+        "color-space" : "extended-srgb",
         "components" : {
-          "alpha" : "1.000",
-          "blue" : "0.930",
-          "green" : "0.930",
-          "red" : "0.930"
+          "alpha" : "0.300",
+          "blue" : "0.000",
+          "green" : "0.800",
+          "red" : "1.000"
         }
       },
       "idiom" : "universal"
